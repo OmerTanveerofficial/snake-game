@@ -46,3 +46,4 @@ python snake.py
 - Python 3.6+
 - Unix/macOS terminal (uses `termios` for raw input)
 - Terminal with ANSI color and Unicode support
+
